@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documento Bootstrap 5</title>
+ <link rel="stylesheet" href="style/style.css">
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+
+  <body> 
+<head>
+  ...
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const audio = document.getElementById('musicaFondo');
+      setTimeout(() => {
+        audio.muted = false;
+        audio.play().catch(() => {});
+      }, 500);
+    });
+  </script>
+</head>
+
+<body>
+  <audio id="musicaFondo" autoplay loop muted>
+    <source src="Aud/sonfondo.mp3" type="audio/mp3">
+  </audio>
+  
+<header>
+  <div class="container">
+    <div class="d-flex justify-content-center py-3">
+      <a href="#">
+        <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-height:70px;">
+      </a>
+    </div>
+  </div>
+</header>
+
+
+
+<nav class="navbar navbar-expand-md bg-light border-bottom">
+  <div class="container">
+
+
+    <!-- Botón menú hamburguesa en móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuprincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse justify-content-center" id="menuprincipal">
+      <ul class="navbar-nav gap-4 fw-semibold">
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="index.html">HOME</a>
+        </li>
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo I.html">CAPITULO I</a>
+        </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo II.html">CAPITULO II</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo III.html">CAPITULO III</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="creditos.html">CREDITOS</a>
+       </li>
+
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+<section class="py-5 ">
+  <div class="container text-center">
+
+   
+     <h6 class="text-uppercase fw-semibold mb-2 tracking-wide subtitulo-docu">
+      Basado en hechos reales
+     </h6>
+
+    
+    <div class="mx-auto mb-3" style="width: 60px; height: 3px; background-color: #000;"></div>
+
+    
+   
+     <h2 class="fw-bold mb-4 titulo-docu" style="letter-spacing: 1px;">
+    La vida antes del horror
+     </h2>
+
+
+    <p class="parrafo-crimson">
+      Junko Furuta nació en Misato, Saitama, Japón en 1971. Ella vivía con sus padres y dos de sus hermanos, tenía 17 años y era una estudiante de tercer año de secundaria de la escuela Yashio Minami. Junko era una joven tranquila, muy alegre y respetuosa, se llevaba muy bien con todas las personas. En el colegio era bastante tímida y solo se dedicaba a sus estudios, era muy inteligente, tanto así que destacaba en todas las asignaturas del colegio. Debido a su carácter introvertido jamás había tenido novio y ningún tipo de relación con alguien; no le gustaba salir a fiestas y tampoco tenia ningún vicio, por las tardes trabajaba por algunas horas en una fabrica de moldeo de plástico dos veces por semana, pues tenia pensado ahorrar para su viaje de graduación. Pero debido a que trabajaba muy poco y no ganaba lo suficiente, buscó un nuevo empleo en una tienda de electrónica donde tenia pensado trabajar de tiempo completo una vez terminado sus estudios. Cada noche la chica llegaba a casa como de costumbre, sin embargo el 25 de noviembre de 1988 no lo hizo.
+
+    </p>
+
+
+    <p class="parrafo-crimson">  
+Una vez que sus padres se percataron de la ausencia de la joven, llamaron a la policía y reportaron la desaparición de su hija, pero horas mas tarde, Junko llamó y les dijo que había escapado de casa y que se estaría quedando con un amigo y colgó.
+Aquél día de noviembre, un compañero de clase llamado Hiroshi Miyano, quien estaba obsesionado con Junko, se encontraba en compañía de su amigo Nobuharu Minato, deambulando por las calles de la ciudad de Misato, pues habían acordado verse por la noche para robar en algunos negocios y ver si tenían suerte de encontrar algunas mujeres para abusar de ellas.
+
+Al rededor de las 8:30 de la noche, aquellos hombres observaron a Furuta en una bicicleta mientras esta se dirigía a la casa, Hiroshi vio la oportunidad perfecta y le dijo a Minato que derribara a la joven de la bicicleta y corriera. Una vez que Junko se encontraba en el suelo Hiroshi se acercó y bajo el pretexto de que había presenciado el ataque se mostró preocupado y se ofreció  a llevarla a casa. Ella aceptó tal gesto, sin embargo, al darse cuenta de tal plan siniestro que estos sujetos habían planeado, durante el trayecto, amenazó a la joven con hacerle daño si no hacía lo que decía. Así que ante las amenazas la llevó a un almacén cercano con la intención de abusar de ella.
+    </p>
+    
+  </div>
+</section>
+
+<section class="py-4">
+  <div class="container">
+
+    <!-- WRAP PARA ACHICAR EL CARRUSEL -->
+    <div class="carrusel-wrap mx-auto">
+
+      <div id="carruselDocumental" class="carousel slide carrusel-docu" data-bs-ride="carousel">
+
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselDocumental" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#carruselDocumental" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#carruselDocumental" data-bs-slide-to="2"></button>
+        </div>
+
+        <div class="carousel-inner position-relative">
+
+          <div class="carousel-item active">
+            <img src="img/image9.png" class="d-block w-100" alt="Imagen 9">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/image6.png" class="d-block w-100" alt="Imagen 6">
+          </div>
+
+          <div class="carousel-item">
+            <img src="img/image1.png" class="d-block w-100" alt="Imagen 1">
+          </div>
+
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#carruselDocumental" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carruselDocumental" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+
+      </div>
+
+    </div> <!-- fin .carrusel-wrap -->
+
+  </div>
+</section>
+
+
+<section class="py-5 ">
+  <div class="container text-center">
+
+    
+     <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+     Como Junko se resistía, Miyano le dijo que mas le valía hacer lo que le estaba pidiendo, de otra forma, la asesinaría, pues le reveló que pertenecía a una mafia Japonesa llamada Yakuza. La cual llevaba operando desde el siglo 17 en Japón, dicha organización es extremadamente peligrosa pues sus actividades principales son la extorsión, el trafico de estupefacientes, de armas y de seres humanos. Al saber esto, la joven no opuso mayor resistencia y una vez ahí abusó de ella en reiteradas ocasiones. Posterior a eso se le ocurrió llevarla a un hotel para continuar con su macabro plan.
+
+Cuando ambos se encontraban al interior de la habitación, a Hiroshi se recurrió la idea de llamar a sus amigos Jō Ogura y Yasushi Watanabe, asi como a Nobuharu Minato, para presumirles lo que acababa de hacer. Es entonces que uno de ellos, Jō Ogura, le dijo que la mantuviera en cautiverio para que pudieran hacer con ella lo que quisieran, este grupo de amigos tenían un amplio historial criminal, pues con anterioridad habían hecho cosas similares y recientemente, habían privado de la libertad a otra joven de la que también abusaron para después dejarla libre bajo amenazas.
+
+Al rededor de las 3 de la mañana, Miyano llevó a Furuta a un parque cercano, donde Minato, Ogura y Watanabe los estaban esperando, cuando estos se encontraron, en conjunto comenzaron a amenazar a la chica diciendole  que eran miembros de la Yakuza y sabian donde vivia y si decia algo o intentaba escapar asesinarían a toda su familia. Fue entonces que acordaron llevarla a la casa de Minato en el distrito de Ayase de Adachi, donde la tendrían en cautiverio.
+    </p>
+
+    <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+      Al llegar comenzaron a humillarla y abusar de ella en grupo y una vez que terminaron de satisfacer sus perversidades la escondieron y se turnaban para cuidarla. Dos días después el 27 de Noviembre  el grupo de jovenes obligó a Yunko a llamar a su familia para decirles que estaba bien y que detuvieran la investigación policial sobre su desaparición. Ante la llamada los padres de la chica se comunicaron nuevamente a la comisaria para decirles que todo había sido un mal entendido pues su hija se encontraba con un amigo del colegio así que la policía dejo de buscar a Yunko.
+
+Cuando los padres de minato vieron a la joven, los agresores obligaron a Yunko a hacerse pasar por la novia de uno de ellos, pero su rostro de angustia hizo que sus padres se dieran cuenta de que algo no andaba bien, sin embargo no hicieron nada al respecto, pues le temían a su hijo, ya que este era muy violento y agresivo, además de que sabían sobre las conexiones que los amigos de su hijo tenían con la mafia y temían a represarías. Pronto los padres del chico se dieron cuenta que la tenían en contra de su voluntad, incluso su hermano estaba al tanto de lo sucedido, pero ninguno de los familiares hizo nada para evitar la desgracia.
+     </p>
+
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+
+    <div class="row g-4 align-items-center justify-content-center text-center">
+
+      <!-- Imagen Vertical Izquierda -->
+      <div class="col-12 col-md-3">
+        <img src="img/img15.png" class="img-galeria-vertical img-docu" alt="Vertical 1">
+      </div>
+
+       <!-- Imagen Vertical Derecha -->
+      <div class="col-12 col-md-3">
+        <img src="img/img18.jpeg" class="img-galeria-vertical img-docu" alt="Vertical 2">
+      </div>
+
+      <!-- Imagen Vertical Derecha -->
+      <div class="col-12 col-md-3">
+        <img src="img/img16.png" class="img-galeria-vertical img-docu" alt="Vertical 2">
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+<section class="py-5">
+  <div class="container d-flex justify-content-between">
+
+    <!-- Botón SIGUIENTE -->
+    <a href="Capitulo II.html" class="btn btn-outline-light btn-nav-docu">
+      Siguiente →
+    </a>
+
+  </div>
+</section>
+
+   
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>

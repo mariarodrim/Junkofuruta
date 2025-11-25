@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documento Bootstrap 5</title>
+ <link rel="stylesheet" href="style/style.css">
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const video = document.getElementById("videoUnico");
+    const btn   = document.getElementById("playBtn");
+
+    function playVideo() {
+      video.play().then(() => {
+        btn.style.display = "none";
+      }).catch(err => {
+        console.error("Error al reproducir:", err);
+      });
+    }
+
+    function pauseVideo() {
+      video.pause();
+      btn.style.display = "flex";
+    }
+
+    // Click en el botón central
+    btn.addEventListener("click", function (e) {
+      e.preventDefault();
+      if (video.paused) {
+        playVideo();
+      } else {
+        pauseVideo();
+      }
+    });
+
+    // Click en el propio video
+    video.addEventListener("click", function () {
+      if (video.paused) {
+        playVideo();
+      } else {
+        pauseVideo();
+      }
+    });
+
+    // Cuando termina, vuelve el botón y el video al inicio
+    video.addEventListener("ended", function () {
+      video.currentTime = 0;
+      btn.style.display = "flex";
+    });
+  });
+</script>
+
+
+  <body> 
+<head>
+  ...
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const audio = document.getElementById('musicaFondo');
+      setTimeout(() => {
+        audio.muted = false;
+        audio.play().catch(() => {});
+      }, 500);
+    });
+  </script>
+</head>
+
+<body>
+  <audio id="musicaFondo" autoplay loop muted>
+    <source src="Aud/sonfondo.mp3" type="audio/mp3">
+  </audio>
+  
+<header>
+  <div class="container">
+    <div class="d-flex justify-content-center py-3">
+      <a href="#">
+        <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-height:70px;">
+      </a>
+    </div>
+  </div>
+</header>
+
+
+
+<nav class="navbar navbar-expand-md bg-light border-bottom">
+  <div class="container">
+
+
+    <!-- Botón menú hamburguesa en móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuprincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse justify-content-center" id="menuprincipal">
+      <ul class="navbar-nav gap-4 fw-semibold">
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="index.html">HOME</a>
+        </li>
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo I.html">CAPITULO I</a>
+        </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo II.html">CAPITULO II</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo III.html">CAPITULO III</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="creditos.html">CREDITOS</a>
+       </li>
+
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+<section class="py-5 ">
+  <div class="container text-center">
+
+   <h2 class="fw-bold mb-4 titulo-docu" style="letter-spacing: 1px;">
+    "Justicia" y memoria
+   </h2>
+
+ <div class="mx-auto mb-3" style="width: 60px; height: 3px; background-color: #520000;"></div>
+
+
+  </div>
+</section>
+
+
+
+
+<section class="py-4">
+  <div class="container">
+
+    <div class="video-wrapper mx-auto">
+      <!-- VIDEO -->
+      <video
+        id="videoUnico"
+        class="video-gris"
+        preload="none"
+        poster="img/image.png">
+        <source src="vid/vid1.mp4" type="video/mp4">
+        Tu navegador no soporta videos HTML5.
+      </video>
+
+      <!-- BOTÓN CENTRADO -->
+      <button id="playBtn" class="btn-play-overlay" type="button">
+        <span class="icono-play"></span>
+      </button>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+
+<section class="py-5 ">
+  <div class="container text-center">
+   
+    <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+      Llegó el 4 de enero de 1989, ese día los jovenes querían divertirse aún más, Junko no podía levantarse y se encontraba inmóvil sobre el suelo, aún así la desafiaron a un juego de fichas llamado solitario mahjong, el cual tiene como objetivo despejar el tablero eliminando todos los pares idénticos de la composición del juego. Inesperadamente y pese a no estar bien física y mentalmente, ella logró ganarle a los chicos, así que para castigarla la hicieron ponerse de pie y le golpearon los pies con un palo, hasta que su cuerpo colapsó y cayó al suelo en un ataque de convulsiones. Como Junko estaba sangrando profusamente y salía pus de sus quemaduras infectadas, los sujetos se cubrieron las manos con bolsas de plástico y continuaron golpeándola. Dejaron caer una mancuerna de hierro sobre su estomago y finalmente le prendieron fuego, el ataque final duró cerca de dos horas, hasta que Junko   no soportó más y perdió la vida aquel día.
+     </p>
+ <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+  Por temor a que alguien descubriera el cuerpo, la envolvieron en una manta y la metieron dentro de una maleta de viaje. Para no dejar ningún indicio de su cuerpo, se les ocurrió la idea de meterla en un tambor de 55 galones y lo llenaron de concreto. Alrededor de las 8 de la noche, lo cargaron en una camioneta y finalmente se deshicieron de él en un terreno baldío en Koto.
+
+Diecinueve días después, el 23 de enero de 1989 Hiroshi Miyano y Jō Ogura, fueron arrestados por abusar de la chica de 19 años a la que habían privado de la libertad, ya que se encontró ropa de mujer interior en uno de los dos domicilios de los agresores. Durante el interrogatorio, uno de los oficiales le hizo creer a Hiroshi que ya sabia lo que habían hecho, inmediatamente pensó que Ogura había confesado el crimen de Junko Furuta así que este les dijo dónde encontrar el cuerpo. 
+      </p>
+    
+  </div>
+</section>
+
+<section class="py-5">
+  <div class="container">
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- TARJETA 1 -->
+      <div class="col-md-4">
+        <div class="gif-card p-0 mx-auto">
+          
+          <div class="gif-img">
+            <img src="img/gif1.gif" class="img-fluid" alt="GIF 1">
+          </div>
+
+        </div>
+      </div>
+
+      <!-- TARJETA 2 -->
+      <div class="col-md-4">
+        <div class="gif-card p-0 mx-auto">
+
+          <div class="gif-img">
+            <img src="img/gif2.gif" class="img-fluid" alt="GIF 2">
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<section class="py-5 ">
+  <div class="container text-center">
+
+    
+     <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+     Una vez que se dio a conocer el caso, los investigadores se encontraron un informe en el cual dos policías fueron enviados a la casa de Minato luego de que se recibió un reporte de los padres de un joven, indicando que en esa casa tenían a una chica privada de la libertad, sin embargo cuando estos acudieron fueron recibidos por Minato, quien les dijo a los oficiales que si querían podían pasar y mirar dentro de la casa, creyendo de que esa era prueba suficiente de que no había nada malo rechazaron la invitación y se marcharon del sitio.
+
+Después del arresto de Hiroshi y Ogura quien apenas hacia unos días fue arrestado por abusar de otra joven, se sumaron otras tres personas más, Yasushi Watanabe, Nobuharu Minato y el hermano de Minato por complicidad en el caso, sin embargo debido a que estos eran muy jovenes el tribunal japones no dio a conocer sus nombres inicialmente pero debido a la crueldad del caso algunos periodistas aseguraron que los agresores no merecían que nadie defendiera de sus derechos humanos.
+    </p>
+
+     <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+      Los estudios forenses informaron que la causa del deceso fue por una conmoción de choque debido a la tortura infringida, fue tanto el sufrimiento y el estrés que su cerebro se redujo de tamaño.
+
+Debido  a que los perpetradores eran menores cuando se cometió el crimen, no pudieron juzgarlos como adultos. En Julio de 1990 un tribunal de primera instancia condenó a Hiroshi Miyano a 17 años de prisión, sin embargo el joven no estaba contento con la sentencia y apeló la decisión, debido a esto le dieron 3 años adicionales y su sentencia final fue de 20 años, además de que los padres del agresor tuvieron que pagar 50 millones de yenes a los padres de Furuta por concepto de reparación de daño.
+     </p>
+    
+     <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+      Nobuharu Minato quien inicialmente recibió una sentencia de 4 a 6 años recibió una condena de 8 años en prisión, los padres y el hermano de Minato no fueron acusados por el crimen a pesar de que estaban conscientes de todos los acontecimientos; Yasushi Watanabe fue  condenado de igual forma a 8 años por complicidad en el caso y finalmente Jō Ogura estuvo 8 años en prisión juvenil antes de ser liberado en agosto de 1999, después de su liberación se dice que se jactó de su papel en el caso.
+      </p>
+    
+  </div>
+</section>
+
+
+
+ <section class="py-5 fade-in-up">
+  <div class="container text-center">
+
+    <img src="img/image5.png" class="img-vintage img-fluid" alt="noticia antigua">
+
+  </div>
+</section>
+
+
+
+<section class="py-5 ">
+  <div class="container text-center">
+     <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+      Los estudios forenses informaron que la causa del deceso fue por una conmoción de choque debido a la tortura infringida, fue tanto el sufrimiento y el estrés que su cerebro se redujo de tamaño.
+
+Debido  a que los perpetradores eran menores cuando se cometió el crimen, no pudieron juzgarlos como adultos. En Julio de 1990 un tribunal de primera instancia condenó a Hiroshi Miyano a 17 años de prisión, sin embargo el joven no estaba contento con la sentencia y apeló la decisión, debido a esto le dieron 3 años adicionales y su sentencia final fue de 20 años, además de que los padres del agresor tuvieron que pagar 50 millones de yenes a los padres de Furuta por concepto de reparación de daño.
+     </p>
+    
+     <p class="mx-auto parrafo-crimson" style="max-width: 700px;">
+      Nobuharu Minato quien inicialmente recibió una sentencia de 4 a 6 años recibió una condena de 8 años en prisión, los padres y el hermano de Minato no fueron acusados por el crimen a pesar de que estaban conscientes de todos los acontecimientos; Yasushi Watanabe fue  condenado de igual forma a 8 años por complicidad en el caso y finalmente Jō Ogura estuvo 8 años en prisión juvenil antes de ser liberado en agosto de 1999, después de su liberación se dice que se jactó de su papel en el caso.
+      </p>
+    
+  </div>
+</section>
+
+
+
+
+ <section class="py-5 fade-in-up">
+  <div class="container text-center">
+
+    
+    <img src="img/image14.jpg" class="img-vintage img-fluid" alt="noticia antigua">
+
+    <div class="mx-auto linea-roja"></div>
+
+  </div>
+</section>
+
+<section class="py-5 fade-in-up">
+  <div class="container text-center">
+
+   <section class="py-5">
+  <div class="container d-flex justify-content-between">
+
+    <!-- Botón ANTERIOR -->
+    <a href="Capitulo II.html" class="btn btn-outline-light btn-nav-docu">
+      ← Anterior
+    </a>
+
+    <!-- Botón SIGUIENTE -->
+    <a href="creditos.html" class="btn btn-outline-light btn-nav-docu">
+      Siguiente →
+    </a>
+
+  </div>
+</section>
+
+
+   
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>

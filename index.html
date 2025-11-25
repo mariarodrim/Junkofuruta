@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documento Bootstrap 5</title>
+ <link rel="stylesheet" href="style/style.css">
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <body> 
+ 
+<header>
+  <div class="container">
+    <div class="d-flex justify-content-center py-3">
+      <a href="#">
+        <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-height:70px;">
+      </a>
+    </div>
+  </div>
+</header>
+
+
+
+<nav class="navbar navbar-expand-md bg-light border-bottom">
+  <div class="container">
+
+
+    <!-- Botón menú hamburguesa en móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuprincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse justify-content-center" id="menuprincipal">
+      <ul class="navbar-nav gap-4 fw-semibold">
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="index.html">HOME</a>
+        </li>
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo I.html">CAPITULO I</a>
+        </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo II.html">CAPITULO II</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo III.html">CAPITULO III</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="creditos.html">CREDITOS</a>
+       </li>
+
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+<section class="py-4 hero-caso">
+  <div class="container-fluid p-0">
+
+    <!-- LÍNEA ROJA SUPERIOR -->
+    <div class="hero-border"></div>
+
+    <div class="position-relative hero-wrapper text-center">
+
+      <!-- IMAGEN -->
+      <img src="img/img20c.JPG" class="img-fluid w-100" alt="Imagen">
+
+      <!-- FILTRO OSCURO -->
+      <div class="hero-overlay"></div>
+
+      <!-- TÍTULO ENCIMA DE LA IMAGEN -->
+      <h2 class="titulo-sobre-imagen">
+        El caso de Junko Furuta
+      </h2>
+
+    </div>
+
+    <!-- LÍNEA ROJA INFERIOR -->
+    <div class="hero-border"></div>
+
+  </div>
+</section>
+
+<section class="py-4 ">
+  <div class="container text-center">
+
+    <p class="mx-auto texto-footer" style="max-width: 700px;">
+     Algunas historias no buscan ser contadas… pero necesitan ser escuchadas.
+    </p>
+ 
+  </div>
+
+
+
+</section>
+
+
+<section class="py-5 text-center">
+  <div class="container">
+    <a href="Capitulo I.html" class="btn-entrar-docu">ENTRAR AL CASO</a>
+  </div>
+</section>
+
+
+
+
+
+<section class="py-5 ">
+  <div class="container text-center">
+
+     <h3 class="fw-bold mb-4 titulo-docu" style="letter-spacing: 1px;">
+    Advertencia de contenido
+     </h3>
+  
+
+    <p class="mx-auto texto-footer" style="max-width: 700px;">
+    Esta historia contiene hechos reales de violencia.  Aunque no incluye imágenes explícitas, su contenido puede resultar perturbador para algunas personas.  Se recomienda discreción y sensibilidad al navegar por las siguientes secciones.
+    </p>
+ 
+  </div>
+</section>
+
+
+   
+<section class="py-5">
+  <div class="container text-center">
+
+    <!-- LOGO -->
+    <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-width: 120px;">
+
+    <!-- COPYRIGHT -->
+    <p class="mt-3 small texto-footer">
+      © 2025 Proyecto documental – Todos los derechos reservados.
+    </p>
+
+  </div>
+</section>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

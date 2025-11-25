@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Documento Bootstrap 5</title>
+ <link rel="stylesheet" href="style/style.css">
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+  </head>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <body> 
+    <head>
+  ...
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      const audio = document.getElementById('musicaFondo');
+      setTimeout(() => {
+        audio.muted = false;
+        audio.play().catch(() => {});
+      }, 500);
+    });
+  </script>
+</head>
+
+<body>
+  <audio id="musicaFondo" autoplay loop muted>
+    <source src="Aud/sonfondo.mp3" type="audio/mp3">
+  </audio>
+
+  
+<header>
+  <div class="container">
+    <div class="d-flex justify-content-center py-3">
+      <a href="#">
+        <img src="img/logo.png" alt="Logo" class="img-fluid" style="max-height:70px;">
+      </a>
+    </div>
+  </div>
+</header>
+
+
+
+<nav class="navbar navbar-expand-md bg-light border-bottom">
+  <div class="container">
+
+
+    <!-- Botón menú hamburguesa en móviles -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuprincipal">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+    <div class="collapse navbar-collapse justify-content-center" id="menuprincipal">
+      <ul class="navbar-nav gap-4 fw-semibold">
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="index.html">HOME</a>
+        </li>
+
+        <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo I.html">CAPITULO I</a>
+        </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo II.html">CAPITULO II</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="Capitulo III.html">CAPITULO III</a>
+       </li>
+
+       <li class="nav-item">
+         <a class="nav-link text-dark nav-docu" href="creditos.html">CREDITOS</a>
+       </li>
+
+
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+<section class="py-5 creditos-section">
+  <div class="container">
+
+    <h2 class="text-center titulo-creditos mb-5">CRÉDITOS</h2>
+
+    <div class="row justify-content-center g-5">
+
+      <!-- Periodista 1 -->
+      <div class="col-md-4 text-center">
+        <div class="credit-card mx-auto">
+          <img src="img/imgsid.jpg" class="img-fluid credit-img" alt="Periodista 1">
+
+          <h5 class="nombre-credito mt-3">Siddhi Devi Holguín</h5>
+          <p class="rol-credito">Curaduría – Edición Documental</p>
+
+          <div class="linea-roja-creditos"></div>
+        </div>
+      </div>
+
+      <!-- Periodista 2 -->
+      <div class="col-md-4 text-center">
+        <div class="credit-card mx-auto">
+          <img src="img/imgmajo.jpg" class="img-fluid credit-img" alt="Periodista 2">
+
+          <h5 class="nombre-credito mt-3">María José Rodriguez</h5>
+          <p class="rol-credito">Investigación – Redacción</p>
+
+          <div class="linea-roja-creditos"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Información adicional documental -->
+    <div class="mt-5 text-center">
+      <p class="texto-final-docu">
+        Proyecto documental independiente realizado con fines informativos y educativos.  
+        Basado en archivos históricos, reportes policiales y reconstrucciones periodísticas.
+      </p>
+
+      <p class="texto-final-docu mt-3">
+        Agradecimientos especiales a todas las fuentes consultadas, periodistas de la época y familias que permitieron reconstruir estos hechos.
+      </p>
+
+      <div class="linea-roja-creditos mx-auto mt-4"></div>
+
+      <p class="texto-final-docu mt-4 small">
+        © 2025 Proyecto Documental – Todos los derechos reservados.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="py-5 fade-in-up">
+  <div class="container text-center">
+
+   <section class="py-5">
+  <div class="container d-flex justify-content-between">
+
+    <!-- Botón ANTERIOR -->
+    <a href="Capitulo II.html" class="btn btn-outline-light btn-nav-docu">
+      ← Anterior
+    </a>
+ <!-- Botón SIGUIENTE -->
+    <a href="index.html" class="btn btn-outline-light btn-nav-docu">
+      Home →
+    </a>
+  </div>
+</section>
+
+
+ <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+  </body>
